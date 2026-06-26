@@ -69,6 +69,7 @@ stdin path through `run`.
 ## Limits
 
 - no compression, no retention pruning, no cross-process file locking
+- one writer per directory is assumed; two processes can interleave segments
 - payloads are stored verbatim, so anything sensitive stays on disk
 
 License: MIT, see LICENSE.
